@@ -73,7 +73,7 @@ Source: StockAnalysis ticker pages (opened). **SNDK split 8-for-1 on Nov 19–20
 
    FX Leaders also lists cuts from Argus, TD Cowen and Freedom Broker (Buy ratings kept) without figures; I could not establish their dates.
 3. **Form 144: MaryAnn Wright, 5,000 shares, about $3.9M.** Filed Dec 29, 15:54 ET **[IN]** | *Insider* | [Stock Titan](https://www.stocktitan.net/sec-filings/MU/) (opened)
-   Described as an amendment to sales first reported for Dec 21–23. The page labels Wright a "10% stockholder", which is implausible for this size; she is a Micron director as far as I know. Small and likely routine.
+   Described as an amendment to sales first reported for Dec 21–23. The page labels Wright a "10% stockholder", which is implausible for this size; Wright is a Micron director as far as I know (not verified today). Small and likely routine.
 
 ## SanDisk (SNDK)
 
